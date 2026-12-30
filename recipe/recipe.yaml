@@ -1,6 +1,6 @@
 context:
   name: readcon-core
-  version: "0.27.1"
+  version: "0.28.0"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/lode-org/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 7171efc97d1eef50bbfcec3eefc36786960a25d32fbc8f2988f3951ae2de7ffa
+  sha256: 2ec32fe6c41f0c6567c882ffa598cc92ca2905daf673c1654f8b7b3e0581b41c
 
 build:
   number: 0
